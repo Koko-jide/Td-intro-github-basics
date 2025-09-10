@@ -4,6 +4,9 @@ Git is a free open source system created by Linus Torvalds in 2005, Git is distr
 ## Version Control Definition
 Version control is a sytem that helps you track and manage changes to your files and codes.
 ## Process of committing a project to Github repository
-1. Run the 'git add' command followed by a dot
-2. Specify the name of the file
-3. Push to your repository
+1. Go to your project folder
+2. Initialize Git
+3. Add your files
+4. Commit your changes
+5. Connect to Github repo
+6. Push to Github
